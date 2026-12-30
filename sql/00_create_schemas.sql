@@ -1,0 +1,7 @@
+CREATE DATABASE IF NOT EXISTS f1_staging
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+CREATE DATABASE IF NOT EXISTS f1_dwh
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
