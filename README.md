@@ -6,7 +6,7 @@ Projet de mon Master en Intelligence Artificielle, que je reprends et corrige é
 ## Avancement
 
 - [x] Configuration et schémas
-- [ ] Chargement des CSV
+- [x] Chargement des CSV
 - [ ] Dimensions et tables de faits
 - [ ] Construction de l'entrepôt
 - [ ] Vues et indicateurs
