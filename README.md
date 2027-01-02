@@ -8,7 +8,7 @@ Projet de mon Master en Intelligence Artificielle, que je reprends et corrige é
 - [x] Configuration et schémas
 - [x] Chargement des CSV
 - [x] Dimensions et tables de faits
-- [ ] Construction de l'entrepôt
+- [x] Construction de l'entrepôt
 - [ ] Vues et indicateurs
 - [ ] Tests et contrôles qualité
 - [ ] Exports pour Tableau
